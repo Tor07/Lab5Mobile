@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Поиск рейсов</string>
+    <string name="search_hint">Аэропорт вылета</string>
+    <string name="suggestions_title">Выберите аэропорт</string>
+    <string name="favorites_title">Избранные направления</string>
+    <string name="flights_from">Вылеты из %1$s</string>
+    <string name="depart_label">ВЫЛЕТ</string>
+    <string name="arrive_label">ПРИЛЁТ</string>
+    <string name="airport_line">%1$s  %2$s</string>
+    <string name="flight_id">ID направления: %1$d</string>
+    <string name="add_favorite">Добавить направление в избранное</string>
+    <string name="remove_favorite">Удалить направление из избранного</string>
+    <string name="select_airport_accessibility">Искать вылеты из %1$s, %2$s</string>
+    <string name="no_airport">Аэропорт не найден. Введите трёхбуквенный код IATA или часть названия.</string>
+    <string name="no_favorites">Избранных направлений пока нет. Найдите аэропорт и нажмите на звезду у направления.</string>
+    <string name="no_routes">Для этого аэропорта нет направлений.</string>
+    <string name="database_error">Не удалось прочитать данные аэропортов. Попробуйте ещё раз.</string>
+</resources>
