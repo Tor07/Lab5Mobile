@@ -1,3 +1,20 @@
 <resources>
-    <string name="app_name">Lab5Mobile</string>
+    <string name="app_name">Flight Search</string>
+    <string name="search_hint">Enter departure airport</string>
+    <string name="suggestions_title">Choose an airport</string>
+    <string name="favorites_title">Favorite routes</string>
+    <string name="flights_from">Flights from %1$s</string>
+    <string name="depart_label">DEPART</string>
+    <string name="arrive_label">ARRIVE</string>
+    <string name="airport_line">%1$s  %2$s</string>
+    <string name="flight_id">Route ID: %1$d</string>
+    <string name="add_favorite">Add route to favorites</string>
+    <string name="remove_favorite">Remove route from favorites</string>
+    <string name="favorite_symbol_filled" translatable="false">★</string>
+    <string name="favorite_symbol_empty" translatable="false">☆</string>
+    <string name="select_airport_accessibility">Search from %1$s, %2$s</string>
+    <string name="no_airport">No matching airport. Search by a three-letter IATA code or airport name.</string>
+    <string name="no_favorites">No favorite routes yet. Search for an airport and tap the star on a route.</string>
+    <string name="no_routes">There are no routes for this airport.</string>
+    <string name="database_error">Airport data could not be read. Please try again.</string>
 </resources>

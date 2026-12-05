@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="flight_blue">#1E5FA8</color>
+    <color name="flight_blue_dark">#A9C7FF</color>
+    <color name="flight_sky">#DCE7FF</color>
+    <color name="flight_surface">#F7F8FC</color>
+    <color name="flight_surface_dark">#181B20</color>
+    <color name="flight_star">#B05F00</color>
 </resources>
